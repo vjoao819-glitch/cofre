@@ -31,6 +31,56 @@
       <p id="vazou-detalhe" class="explica"></p>
     </section>
     <script src="vazou.js"></script>
+	
+<section class="ferramenta">
+  <h2>Gerador de senhas seguras</h2>
+
+  <p class="explica">
+    Gere senhas aleatórias e personalizadas para
+    aumentar sua segurança digital.
+  </p>
+
+  <label for="minha-tamanho">Tamanho da senha:</label>
+
+  <input id="minha-tamanho" type="number"
+         min="8" max="64" value="16">
+
+  <p>
+    <label>
+      <input id="minha-maiusculas" type="checkbox" checked>
+      Letras maiúsculas
+    </label>
+  </p>
+
+  <p>
+    <label>
+      <input id="minha-numeros" type="checkbox" checked>
+      Números
+    </label>
+  </p>
+
+  <p>
+    <label>
+      <input id="minha-simbolos" type="checkbox" checked>
+      Símbolos
+    </label>
+  </p>
+
+  <button id="minha-gerar" type="button">
+    Gerar senha
+  </button>
+
+  <button id="minha-copiar" type="button">
+    Copiar senha
+  </button>
+
+  <p id="minha-resultado" class="resultado"></p>
+  <p id="minha-status" class="explica"></p>
+
+</section>
+
+<script src="minha-senha.js"></script>
+
     <!-- FERRAMENTAS: cole cada trecho novo logo ACIMA desta linha -->
   </main>
 
