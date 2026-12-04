@@ -38,3 +38,30 @@ Durante o desenvolvimento, pratiquei commits, branches, merges, resolução de c
 João Victor Leão Magalhães
 
 Estudante de Ciência da Computação.
+
+## Minha ferramenta: Gerador de senhas seguras
+
+O gerador de senhas permite criar senhas aleatórias e
+personalizadas diretamente no navegador.
+
+### Funcionalidades
+
+- Escolha do tamanho da senha entre 8 e 64 caracteres.
+- Inclusão opcional de letras maiúsculas.
+- Inclusão opcional de números e símbolos.
+- Geração de caracteres com aleatoriedade criptográfica.
+- Botão para copiar a senha.
+- Validação dos dados informados pelo usuário.
+
+### Segurança
+
+A ferramenta utiliza crypto.getRandomValues() para
+sortear os caracteres. As senhas são geradas localmente,
+sem envio para servidores ou armazenamento de dados.
+
+### Como utilizar
+
+1. Escolha o tamanho da senha.
+2. Selecione os tipos de caracteres desejados.
+3. Clique em Gerar senha.
+4. Utilize o botão Copiar senha.
